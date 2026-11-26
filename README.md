@@ -6,7 +6,7 @@ that runs an Xbox Series title natively on Windows from files the user supplies.
 ## The goal
 
 **A stable 30 fps or more without ray tracing, then as high a frame rate and as
-low frame times as the PC allows**, on an AMD RX 7900 XTX first and on PCs with
+low frame times as the PC allows**, on an AMD RX 6900 XT first and on PCs with
 32 GB (later 16 GB) of RAM.
 
 The way there is **porting, not emulating**: patching the title's renderer so it
@@ -22,8 +22,8 @@ or publisher.
 
 ## Where it stands (2026-11-26)
 
-Tested on one machine only: Windows 11, Intel i9-12900K, 64 GB RAM, Radeon
-RX 7900 XTX, ray tracing off.
+Tested on one machine only: Windows 11, 2x Intel Xeon E5-2698v3, 128 GB RAM, Radeon
+RX 6900 XT, ray tracing off.
 
 | | |
 |---|---|
@@ -76,8 +76,8 @@ model 6.6 and mesh shaders, Rust (the toolchain is pinned), the MSVC build
 tools, and your own dump of the title.
 
 ```powershell
-git clone https://github.com/avatarmanz/VIctory-7900XTX
-cd VIctory-7900XTX
+git clone https://github.com/rbx-br/VIctory-6900XT/
+cd VIctory-6900XT
 copy victory.example.toml victory.toml      # then set your paths, outside this folder
 cargo build --locked --profile diag -p victory --features diagnostics
 scripts\play.ps1 -Exe <path of your copy's executable>
